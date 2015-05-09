@@ -1,0 +1,1 @@
+* Minutes for Hangout on 05/05/2015: [google_doc](https://drive.google.com/open?id=1_8NsT9S7XJyFr4xMyd--pKmnqRb1kTinyxO3ShBXmwk&authuser=0)
