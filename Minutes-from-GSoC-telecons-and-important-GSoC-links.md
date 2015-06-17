@@ -16,3 +16,4 @@
 * Minutes for Hangout on 03/06/2015: [google_doc](https://drive.google.com/open?id=1MIiOwtfaDe9W5LPnJjIEhLjCbO5f-RHS2j-RLxdOwGk&authuser=0)
 * Minutes for Hangout on 10/06/2015: [google_doc](https://drive.google.com/open?id=12GRzhW3gK7T41ERMTnDiY86Q8-WC1PmGYWfM0xmzDvQ&authuser=0)
 * Minutes for Hangout on 17/06/2015: [google_doc](https://drive.google.com/open?id=148IH36Yy3yuNJp6_dBApJKPZdCGwLXOjtmR4xEV0k98&authuser=0)
+* Minutes for Hangout on 24/06/2015: [google_doc](https://drive.google.com/open?id=1EluIFrvrVPEj1UB0MWW03KG4rXBW-80v1PxtB-cb6kI&authuser=0)
