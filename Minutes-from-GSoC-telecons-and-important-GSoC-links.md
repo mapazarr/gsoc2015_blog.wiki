@@ -25,3 +25,4 @@
 * Minutes for Skype on 03/08/2015: [google_doc](https://drive.google.com/open?id=1_AhWYKjEnwZoYt9W30q648dqMbE7CgyZHQKORh57rM4)
 * Minutes for Skype/Hangout on 04/08/2015: [google_doc](https://drive.google.com/open?id=1A4Sp_Vl8EAe7q_Eug6JkmR3tci9or5J8BJLiQ0rhtFI)
 * Minutes for Hangout on 12/08/2015: [google_doc](https://drive.google.com/open?id=1h9owBA9u2l6CyxVkhHUcwkTzeDidWvcRcM_-ZlBfHsg)
+* Minutes for Hangout on 19/08/2015: [google_doc](https://drive.google.com/open?id=1pUYUGvEdWV3EOu79FXRK6TBQYje_j5GdoY83sT6MPo0)
